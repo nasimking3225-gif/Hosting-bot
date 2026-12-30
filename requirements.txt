@@ -1,0 +1,5 @@
+# Required packages for app.py
+pyTelegramBotAPI
+Flask
+psutil
+requests
